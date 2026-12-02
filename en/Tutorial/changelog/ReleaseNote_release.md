@@ -1,3 +1,6 @@
+## 5.38.2026113003
+* Added HBuilder V, a new-generation IDE based on a secondary development of the VS Code core, providing better support for uni-app x steam cross-platform development [Documentation](https://doc.dcloud.net.cn/hbuilderv/)
+
 ## 5.34.2026102909
 * Fixed Language Service i18n internationalization hover tooltip not working in uni-app x projects [Details](https://issues.dcloud.net.cn/pages/issues/detail?id=34072)
 * Fixed an issue introduced in version 5.33 where, in some scenarios, the compiler could not find the TypeScript compilation plugin, causing compilation to fail [Details](https://issues.dcloud.net.cn/pages/issues/detail?id=34194)

@@ -1,3 +1,6 @@
+## 5.38.2026113003
+* 新增 HBuilder V 基于 vscode 内核二开的新一代IDE，更好的支持uni-app x蒸汽跨端开发 [文档](https://doc.dcloud.net.cn/hbuilderv/)
+
 ## 5.34.2026102909
 * 修复 语言服务 uniapp x项目i18n国际化悬浮提示失效 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=34072)
 * 修复 5.33版本引发的 在部分场景下，编译器无法找到 TypeScript 编译插件，导致编译失败 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=34194)
