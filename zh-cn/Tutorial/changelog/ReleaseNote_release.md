@@ -1,3 +1,6 @@
+## 5.39.2026120809
+* 修复 uniapp框架的一些Bug
+
 ## 5.38.2026113003
 * 新增 HBuilder V 基于 vscode 内核二开的新一代IDE，更好的支持uni-app x蒸汽跨端开发 [文档](https://doc.dcloud.net.cn/hbuilderv/)
 

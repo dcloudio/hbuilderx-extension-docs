@@ -1,3 +1,7 @@
+## 5.39.2026120809
+* Fixed some Bugs
+
+
 ## 5.38.2026113003
 * Added HBuilder V, a new-generation IDE based on a secondary development of the VS Code core, providing better support for uni-app x steam cross-platform development [Documentation](https://doc.dcloud.net.cn/hbuilderv/)
 
