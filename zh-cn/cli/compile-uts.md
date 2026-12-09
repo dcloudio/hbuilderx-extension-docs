@@ -48,6 +48,8 @@ cli compile app-android --project demo --uni_module /path/to/demo/uni_modules/aa
 
 ### compile app-ios@compile-app-ios
 
+> `--iosTarget` 需 HBuilderX **5.41+** 版本
+
 通过 CLI 编译 iOS 平台 UTS 单文件或单个 `uni_modules` 模块。
 
 **用法：**
@@ -66,6 +68,7 @@ cli compile app-ios --project demo --uni_module aa-bb
 | `--project` | HBuilderX 中已导入项目的名称或绝对路径 |
 | `--file` | 要编译的 UTS 文件路径，支持绝对路径或相对项目目录的路径；与 `--uni_module` 互斥 |
 | `--uni_module` | 要编译的 `uni_modules` 模块目录，支持绝对路径、相对项目目录路径或模块名简写；与 `--file` 互斥 |
+| `--iosTarget` | iOS 运行目标设备类型，取值：`device` 或 `simulator`，默认值为 `device`；传 `simulator` 使用模拟器基座编译 |
 
 **说明：**
 
@@ -83,4 +86,7 @@ cli compile app-ios --project demo --uni_module aa-bb
 
 # 编译单个 uni_modules 模块（传绝对路径）
 cli compile app-ios --project demo --uni_module /path/to/demo/uni_modules/aa-bb
+
+# 使用模拟器基座编译 iOS 平台 UTS 文件
+cli compile app-ios --project demo --file src/uni_modules/demo/utssdk/app-ios/index.uts --iosTarget simulator
 ```

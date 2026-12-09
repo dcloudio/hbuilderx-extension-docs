@@ -57,3 +57,23 @@ cli publish app-harmony --type wgt --project 项目名称
 **注意事项：**
 
 > HBuilderX 4.67-alpha 开始 platform 支持 app-ios/app-android/app-harmony 平台
+
+## 解压 wgt 包@decompress
+
+通过 CLI 解压 wgt 包。蒸汽模式 wgt 为 zstd 压缩的 zip 归档。
+
+**用法：**
+
+```shell
+./cli decompress wgt --help
+./cli decompress wgt --file /Users/demo/demo.wgt
+./cli decompress wgt --file /Users/demo/demo.wgt --output /Users/demo/demo-wgt
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --help | 查看 CLI 命令帮助 |
+| --file | 要解压的 `.wgt` 文件绝对路径，必填 |
+| --output | 解压输出目录；不指定时默认解压到 wgt 同名目录 |

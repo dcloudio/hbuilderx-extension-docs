@@ -217,6 +217,91 @@ cli launch app-harmony --project 项目名称 --compile true --cleanCache true
 cli launch app-harmony --project 项目名称 --pagePath pages/index/index --pageQuery id=123
 ```
 
+## 运行状态查询@launch-status
+
+查询项目当前正在运行的平台。该命令查询整个项目，App、Web 和小程序均可使用。
+
+**用法：**
+
+```shell
+./cli launch status --help
+./cli launch status --project D:/projects/demo-app
+./cli launch status --project D:/projects/demo-app --json true
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --help | 查看 CLI 命令帮助 |
+| --project | HBuilderX 中已导入项目的绝对路径，必填 |
+| --json | 是否以 JSON 格式输出，取值：`true` 或 `false`，默认值为 `false` |
+
+**JSON 输出示例：**
+
+```json
+{
+  "success": true,
+  "project": "demo-app",
+  "path": "D:/projects/demo-app",
+  "running": [
+    {
+      "platform": "app-ios",
+      "deviceId": "00008030-001A2B3C4D5E6F70",
+      "iosTarget": "simulator"
+    }
+  ]
+}
+```
+
+> `platform` 的取值与 `cli launch <platform>` 子命令一致。iOS 真机和模拟器统一返回 `app-ios`，并通过 `iosTarget` 区分 `device` 和 `simulator`。
+
+> 项目没有正在运行的实例时，`running` 为空。如果之前运行过但已经停止，输出中还会包含 `stopped` 和 `reason`。
+
+## 停止 App 运行@launch-stop-app
+
+> 需 HBuilderX **5.41+** 版本
+
+停止项目在指定 App 平台的运行实例。该命令可以停止由 CLI 启动的实例，也可以停止由 HBuilderX 界面启动的实例。
+
+**用法：**
+
+```shell
+./cli launch stop <platform> --project 项目绝对路径 [过滤参数]
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --help | 查看 CLI 命令帮助 |
+| --project | HBuilderX 中已导入项目的绝对路径，必填 |
+| --deviceId | 可选。仅停止指定设备上的实例 |
+| --iosTarget | 可选。`app-ios` 使用，取值：`device` 或 `simulator`，默认值为 `device` |
+
+**平台命令与过滤参数：**
+
+| 命令 | 可选过滤参数 |
+| --- | --- |
+| `cli launch stop app-ios` | `--deviceId`、`--iosTarget` |
+| `cli launch stop app-android` | `--deviceId` |
+| `cli launch stop app-harmony` | `--deviceId` |
+
+**使用示例：**
+
+```shell
+# 停止 Android App 的运行实例
+./cli launch stop app-android --project D:/projects/demo-app
+
+# 只停止指定 Android 设备
+./cli launch stop app-android --project D:/projects/demo-app --deviceId 设备序列号
+
+# 停止 iOS 模拟器实例
+./cli launch stop app-ios --project D:/projects/demo-app --iosTarget simulator
+```
+
+> 不传 `--deviceId` 时，会停止该项目在该 App 平台下匹配到的全部实例。
+
 ## 通过npm scripts使用CLI@npm
 
 我们需要在项目中安装 [@dcloudio/hbuilderx-cli](https://www.npmjs.com/package/@dcloudio/hbuilderx-cli),它是一个桥梁，让我们可以通过命令行来调用 HBuilderX 的强大功能（如启动测试流程）。

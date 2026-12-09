@@ -78,3 +78,26 @@ cli hosting delete  --provider aliyun --space spacename --path /img/
 # 删除指定文件
 cli hosting delete  --provider aliyun --space spacename --path /img/1.png
 ```
+
+### 获取已绑定的托管域名@domain-list
+
+查询指定云服务空间已绑定的前端网页托管域名，供 SSR 发行选择 `ssrHost` 使用。
+
+```shell
+cli webhost domain-list --provider aliyun --spaceId 云空间id [--project 项目绝对路径] [--appid AppID] [--json true]
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --provider | 云服务商代号，必填。可选值：`aliyun`、`alipay`、`tcb` |
+| --spaceId | 云空间 ID，必填 |
+| --project | 项目绝对路径；未提供 `--appid` 时用于读取 `manifest.json` |
+| --appid | 项目 AppID；不传时从 `--project` 的 `manifest.json` 读取 |
+| --json | 是否以 JSON 结构输出域名列表，默认值为 `false` |
+
+```shell
+# 查询阿里云空间已绑定的域名
+cli webhost domain-list --provider aliyun --spaceId 云空间id --project D:/projects/demo-app
+```

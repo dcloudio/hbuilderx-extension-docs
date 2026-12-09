@@ -8,6 +8,8 @@
 
 > **适用项目**：uni-app、uni-app x（`web`）。完整平台对照见 [CLI 概述](/cli/README?id=project-platform)。
 
+> 运行状态查询见 [运行状态查询](/cli/launch-app?id=launch-status)。
+
 ## 运行模式说明@launch-ui
 
 > 需 HBuilderX **5.11+** 版本
@@ -33,9 +35,10 @@
 | --help              | cli 命令帮助                                                               |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                                      |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
-| --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false            |
 | --browser           | 浏览器类型，取值：Built、Chrome、Firefox、Ie、Edge、Safari，默认值为 Built |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false                    |
+| --pagePath          | 启动页面路径                                                               |
+| --pageQuery         | 启动页面查询参数，多个参数使用 & 连接                                      |
 
 **使用示例：**
 
@@ -61,18 +64,43 @@
 # 运行到Web（指定IE浏览器）
 ./cli launch web --project 项目名称 --browser Ie
 
-# 运行到Web（编译模式运行）
-./cli launch web --project 项目名称 --compile true
-
 # 运行到Web（编译错误后继续运行）
 ./cli launch web --project 项目名称 --continue-on-error true
-
-# 运行到Web（组合参数：指定Chrome浏览器 + 编译模式）
-./cli launch web --project 项目名称 --browser Chrome --compile true
-
-# 运行到Web（组合参数：编译模式 + 编译错误后继续运行）
-./cli launch web --project 项目名称 --compile true --continue-on-error true
 ```
+
+> Web 端不支持仅编译模式，请勿传入 `--compile`。
+
+## 停止 Web 运行@launch-stop-web
+
+> 需 HBuilderX **5.41+** 版本
+
+停止项目在 Web 平台的运行实例。该命令可以停止由 CLI 启动的实例，也可以停止由 HBuilderX 界面启动的实例。
+
+**用法：**
+
+```shell
+./cli launch stop web --project 项目绝对路径 [过滤参数]
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --help | 查看 CLI 命令帮助 |
+| --project | HBuilderX 中已导入项目的绝对路径，必填 |
+| --browser | 可选。仅停止指定浏览器中的实例，取值：`Chrome` 或 `Built` |
+
+**使用示例：**
+
+```shell
+# 停止 Web 项目的全部运行实例
+./cli launch stop web --project D:/projects/demo-app
+
+# 只停止 Chrome 中的运行实例
+./cli launch stop web --project D:/projects/demo-app --browser Chrome
+```
+
+> 不传 `--browser` 时，会停止该项目在 Web 平台下匹配到的全部实例。
 
 ## 通过npm scripts使用CLI@npm
 
@@ -97,6 +125,4 @@ npm run launch:web
 # 运行到 Web（指定Chrome浏览器）
 npm run launch:web -- --browser Chrome
 
-# 运行到 Web（编译模式运行）
-npm run launch:web -- --compile true
 ```

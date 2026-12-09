@@ -73,9 +73,12 @@ CLI 的运行、发行等命令面向 **uni-app** 与 **uni-app x** 项目。各
 |用户账号操作，登录、退出等			|[详情](/cli/user)						|
 |文件操作，打开文件并跳转指定行列				|[详情](/cli/file)					|
 |项目操作，导入、关闭项目				|[详情](/cli/project)					|
+|AppID 申请，写入 manifest.json			|[详情](/cli/appid)					|
 |配置项操作，获取、设置配置项		|[详情](/cli/config)				|
 |UTS插件编译										|[详情](/cli/compile-uts)			|
 |app打包												|[详情](/cli/pack)						|
+|App 安装与 IPA 签名						|[详情](/cli/device-tools)			|
+|重启设备上运行的 App					|[详情](/cli/restart-app)			|
 |uniCloud操作，比如云函数上传等	|[详情](/cli/uniCloud)				|
 |uniCloud 前端网页托管					|[详情](/cli/uniCloud-hosting)|
 |uni-app x 蒸汽模式 DevTools	|[详情](/cli/uniappx-vapor-devtools)|

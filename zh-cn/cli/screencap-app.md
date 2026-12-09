@@ -1,10 +1,12 @@
 # CLI uni-app / uni-app x 截图 - 手机、模拟器与 Web@screencap-app
 
-> **手机或模拟器**截图需 HBuilderX **5.01+**；**Web** 截图自 **5.07** 起支持。
+> **手机或模拟器**截图需 HBuilderX **5.01+**；**Web** 截图自 **5.07** 起支持。项目级截图（`--scope project`）和 iOS `--iosTarget` 需 HBuilderX **5.41+**。
 
 通过 CLI 对已运行的 **uni-app** / **uni-app x** 项目进行截图：**手机或模拟器**端支持 Android、iOS、鸿蒙；**Web** 端支持对已运行到浏览器的项目进行截图（仅 **Chrome** 或 **HBuilderX 内置浏览器**）。该功能主要用于辅助 AI 通过截图判断页面显示是否准确，帮助开发者快速验证实际渲染效果。
 
 > **适用项目**：uni-app、uni-app x（`app-android` / `app-ios` / `app-harmony` / `web`）。完整平台对照见 [CLI 概述](/cli/README?id=project-platform)。
+
+> `--scope page` 截取页面长图或当前屏；`--scope project` 截取设备当前画面，仅支持 App 平台、输出 `.png`，且不支持 `--fullPage`。
 
 ## 命令说明
 
@@ -24,9 +26,10 @@
 | ---------- | ---------------------------------------------------------------------------- |
 | --help     | 显示 cli 命令帮助                                                            |
 | --project  | HBuilder X 里导入的项目名称或绝对路径                                        |
-| --deviceId | 设备序列号，需与当前运行会话一致；不填则使用该平台下最近连接的一台设备       |
+| --deviceId | 设备序列号，需与当前运行会话一致；页面级不填时使用最近连接的一台设备，项目级不填时须只有一个运行实例 |
+| --scope    | 截图范围，取值：page（页面级，默认）或 project（项目级）                    |
 | --saveFile | 截图保存的完整文件路径（如 .png），必填                                      |
-| --fullPage | 截图类型，取值：true（长图）或 false（当前屏），默认值为 true                |
+| --fullPage | 页面级截图类型，取值：true（长图）或 false（当前屏），默认值为 true；项目级截图不支持 |
 
 **使用示例：**
 
@@ -51,6 +54,9 @@ D:\ide\HBuilderX\cli.exe screencap app-android --project hello-uni-app-x --saveF
 
 # 对Android App截图（只截取当前屏）
 ./cli screencap app-android --project 项目名称 --saveFile screenshot.png --fullPage false
+
+# 项目级截图（截取设备当前画面，仅支持 .png）
+./cli screencap app-android --project 项目名称 --saveFile screenshot.png --scope project
 ```
 
 ### screencap app-ios
@@ -69,9 +75,11 @@ D:\ide\HBuilderX\cli.exe screencap app-android --project hello-uni-app-x --saveF
 | ---------- | ---------------------------------------------------------------------------- |
 | --help     | 显示 cli 命令帮助                                                            |
 | --project  | HBuilder X 里导入的项目名称或绝对路径                                        |
-| --deviceId | 设备序列号（udid），需与当前运行会话一致；不填则使用该平台下最近连接的一台设备 |
+| --deviceId | 设备序列号（udid），需与当前运行会话一致；页面级不填时使用最近连接的一台设备，项目级不填时须只有一个运行实例 |
+| --iosTarget | iOS 截图目标设备类型，取值：device 或 simulator，默认值为 device |
+| --scope    | 截图范围，取值：page（页面级，默认）或 project（项目级） |
 | --saveFile | 截图保存的完整文件路径（如 .png），必填                                      |
-| --fullPage | 截图类型，取值：true（长图）或 false（当前屏），默认值为 true                |
+| --fullPage | 页面级截图类型，取值：true（长图）或 false（当前屏），默认值为 true；项目级截图不支持 |
 
 **使用示例：**
 
@@ -96,6 +104,9 @@ D:\ide\HBuilderX\cli.exe screencap app-ios --project hello-uni-app-x --saveFile 
 
 # 对iOS App截图（只截取当前屏）
 ./cli screencap app-ios --project 项目名称 --saveFile screenshot.png --fullPage false
+
+# 对 iOS 模拟器项目级截图
+./cli screencap app-ios --project 项目名称 --iosTarget simulator --saveFile screenshot.png --scope project
 ```
 
 ### screencap app-harmony
@@ -114,9 +125,10 @@ D:\ide\HBuilderX\cli.exe screencap app-ios --project hello-uni-app-x --saveFile 
 | ---------- | ---------------------------------------------------------------------------- |
 | --help     | 显示 cli 命令帮助                                                            |
 | --project  | HBuilder X 里导入的项目名称或绝对路径                                        |
-| --deviceId | 设备序列号，需与当前运行会话一致；不填则使用该平台下最近连接的一台设备       |
+| --deviceId | 设备序列号，需与当前运行会话一致；页面级不填时使用最近连接的一台设备，项目级不填时须只有一个运行实例 |
+| --scope    | 截图范围，取值：page（页面级，默认）或 project（项目级）                    |
 | --saveFile | 截图保存的完整文件路径（如 .png），必填                                      |
-| --fullPage | 截图类型，取值：true（长图）或 false（当前屏），默认值为 true                |
+| --fullPage | 页面级截图类型，取值：true（长图）或 false（当前屏），默认值为 true；项目级截图不支持 |
 
 **使用示例：**
 
@@ -141,6 +153,9 @@ D:\ide\HBuilderX\cli.exe screencap app-harmony --project hello-uni-app-x --saveF
 
 # 对鸿蒙App截图（只截取当前屏）
 ./cli screencap app-harmony --project 项目名称 --saveFile screenshot.png --fullPage false
+
+# 项目级截图（截取设备当前画面，仅支持 .png）
+./cli screencap app-harmony --project 项目名称 --saveFile screenshot.png --scope project
 ```
 
 ### screencap web

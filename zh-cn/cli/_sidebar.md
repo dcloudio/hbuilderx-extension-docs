@@ -3,6 +3,7 @@
 * cli 命令
     * [用户账号操作](/cli/user.md)
     * [关闭/打开项目](/cli/project.md)
+    * [申请 AppID](/cli/appid.md)
     * [打开文件](/cli/file.md)
     * [配置项操作](/cli/config.md)
     * [uni-app / uni-app x 发行 - Android/iOS 云打包](/cli/pack.md)
@@ -16,6 +17,8 @@
     * [uni-app / uni-app x 运行 - 手机或模拟器](cli/launch-app.md)
     * [uni-app / uni-app x 运行 - WEB](cli/launch-web.md)
     * [uni-app / uni-app x 运行 - 小程序](cli/launch-miniProgram.md)
+    * [App 安装与 IPA 签名](cli/device-tools.md)
+    * [重启应用](cli/restart-app.md)
     * [App 云打包日志](cli/logcat-pack.md)
     * [uni-app / uni-app x 运行日志 - 手机或模拟器](cli/logcat-app.md)
     * [uni-app / uni-app x 运行日志 - WEB](cli/logcat-web.md)

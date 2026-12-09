@@ -45,6 +45,7 @@ cli pack --help
 | --android.certpassword | Android 自有证书密码，使用自有证书打包时填写 |
 | --android.storepassword | Android 自有证书库密码，使用自有证书打包时填写 |
 | --android.channels | Android 渠道包。可选值：`google`、`yyb`、`360`、`huawei`、`xiaomi`、`oppo`、`vivo`；多个渠道用英文逗号分隔 |
+| --android.aabchannels | Android AAB 渠道包 |
 | --android.antiResignAppid | Android 防重签：绑定 appid，仅值为 `true` 时生效（**仅适用于 uni-app** 项目，需 HBuilderX **5.14+**） |
 | --android.antiResignPackageName | Android 防重签：绑定包名，仅值为 `true` 时生效（**仅适用于 uni-app** 项目，需 HBuilderX **5.14+**） |
 | --android.antiResignCertificate | Android 防重签：绑定签名，仅值为 `true` 时生效（**仅适用于 uni-app** 项目，需 HBuilderX **5.14+**） |
@@ -255,6 +256,46 @@ cli pack cancel --project demo-app --platform app-ios
 | --platform | 要取消打包的平台类型，可选值：`app-ios`、`app-android` |
 
 > `--project` 支持目录名或绝对路径。`--platform` 一次仅支持一个平台。执行前需先启动 HBuilderX；可结合 [pack status](/cli/pack?id=pack-query) 查询当前打包状态。
+
+### pack artifact@pack-artifact
+
+查询单个云打包任务，并在任务成功后下载产物。
+
+**用法：**
+
+```shell
+cli pack artifact --help
+cli pack artifact --project D:/projects/demo-app --ticket <ticket>
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --help | 查看 CLI 命令帮助 |
+| --project | HBuilderX 中已导入项目的绝对路径，必填 |
+| --ticket | 打包提交返回的任务 ticket，必填 |
+
+> 任务尚未完成或产物下载失败时，请根据输出中的任务状态和错误信息重试。
+
+### pack certAlias@pack-certalias
+
+读取 Android 自有证书（keystore）的证书别名列表，便于填写 `--android.certalias`。
+
+**用法：**
+
+```shell
+cli pack certAlias --help
+cli pack certAlias --certfile D:/certs/demo.keystore --storepassword 123456
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --help | 查看 CLI 命令帮助 |
+| --certfile | Android 自有证书（keystore）文件路径，必填 |
+| --storepassword | 证书库密码；证书库有密码时填写 |
 
 ## 打包配置文件格式@config
 

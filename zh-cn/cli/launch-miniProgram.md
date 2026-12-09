@@ -6,6 +6,8 @@
 
 通过 CLI 将 **uni-app** 或 **uni-app x** 项目运行到各平台小程序。**uni-app** 项目支持更多小程序平台；**uni-app x** 项目目前仅支持微信小程序（`mp-weixin`）。其余平台命令标注为「仅适用于 uni-app」。完整平台对照见 [CLI 概述](/cli/README?id=project-platform)。[HBuilderX CLI](/cli/README?id=cli)
 
+> 运行状态查询见 [运行状态查询](/cli/launch-app?id=launch-status)。
+
 ## 运行模式说明@launch-ui
 
 > 需 HBuilderX **5.11+** 版本
@@ -513,6 +515,79 @@ cli launch mp-harmony --project 项目名称 --compile true --cleanCache true
 
 # 运行到快应用联盟（组合参数：编译模式 + 编译错误后继续运行）
 ./cli launch quickapp-webview-union --project 项目名称 --compile true --continue-on-error true
+```
+
+## 停止小程序运行@launch-stop-miniProgram
+
+> 需 HBuilderX **5.41+** 版本
+
+停止项目在指定小程序平台的运行实例。该命令可以停止由 CLI 启动的实例，也可以停止由 HBuilderX 界面启动的实例。
+
+**用法：**
+
+```shell
+./cli launch stop <platform> --project 项目绝对路径 [过滤参数]
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --help | 查看 CLI 命令帮助 |
+| --project | HBuilderX 中已导入项目的绝对路径，必填 |
+| --deviceId | 可选。仅停止指定设备上的实例；仅 `mp-harmony` 支持 |
+
+**平台命令与过滤参数：**
+
+| 命令 | 可选过滤参数 |
+| --- | --- |
+| `cli launch stop mp-weixin` | 无 |
+| `cli launch stop mp-alipay` | 无 |
+| `cli launch stop mp-baidu` | 无 |
+| `cli launch stop mp-toutiao` | 无 |
+| `cli launch stop mp-qq` | 无 |
+| `cli launch stop mp-360` | 无 |
+| `cli launch stop mp-jd` | 无 |
+| `cli launch stop mp-kuaishou` | 无 |
+| `cli launch stop mp-lark` | 无 |
+| `cli launch stop mp-xhs` | 无 |
+| `cli launch stop mp-harmony` | `--deviceId` |
+| `cli launch stop quickapp-webview-huawei` | 无 |
+| `cli launch stop quickapp-webview-union` | 无 |
+
+**使用示例：**
+
+```shell
+# 停止微信小程序运行实例
+./cli launch stop mp-weixin --project D:/projects/demo-app
+
+# 只停止指定鸿蒙设备上的元服务
+./cli launch stop mp-harmony --project D:/projects/demo-app --deviceId 设备序列号
+```
+
+> 不传 `--deviceId` 时，会停止该项目在该小程序平台下匹配到的全部实例。
+
+## 预校验开发者工具路径@launch-devtools-check
+
+预校验小程序开发者工具路径是否可用。命令只读取运行配置和自动探测结果，不写回配置。
+
+**用法：**
+
+```shell
+./cli launch devtools-check --platform mp-weixin
+```
+
+**参数：**
+
+| 参数名称 | 描述 |
+| --- | --- |
+| --help | 查看 CLI 命令帮助 |
+| --platform | 小程序运行平台，必填。可选值：`mp-weixin`、`mp-alipay`、`mp-baidu`、`mp-toutiao`、`mp-qq`、`mp-360`、`mp-kuaishou`、`mp-lark`、`mp-jd`、`mp-xhs`、`quickapp-webview-huawei`、`quickapp-webview-union` |
+
+命令固定输出单行 JSON。路径可用时返回 `succ: true` 和解析到的工具路径；不可用时返回 `succ: false` 和提示信息。
+
+```json
+{"succ":true,"platform":"mp-weixin","settingKey":"weApp.devTools.path","path":"..."}
 ```
 
 ## 通过npm scripts使用CLI@npm
