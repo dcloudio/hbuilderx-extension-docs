@@ -29,7 +29,7 @@ cli pack --help
 | --iscustom | 是否使用自定义基座，仅值为 `true` 时启用 |
 | --safemode | 是否使用安心打包，仅值为 `true` 时启用；否则使用传统打包（**仅适用于 uni-app** 项目） |
 | --sourceMap | 是否生成 SourceMap，默认值为 `false` |
-| --dsyms | 是否生成 iOS 符号表（dSYM）文件。可选值：`true`、`false`；仅值为 `true` 时启用（**仅适用于 uni-app** 项目，需 HBuilderX **5.14+**） |
+| --dsyms | 是否生成 iOS 符号表（dSYM）文件。可选值：`true`、`false`；仅值为 `true` 时启用（**适用于 uni-app、uni-app x 蒸汽模式**，需 HBuilderX **5.14+**） |
 | --isconfusion | 是否启用代码混淆，仅值为 `true` 时启用（**仅适用于 uni-app** 项目） |
 | --splashads | 是否启用开屏广告，仅值为 `true` 时启用（Android / iOS 均支持） |
 | --rpads | 是否启用悬浮红包广告，仅值为 `true` 时启用（**仅适用于 uni-app** 项目，Android / iOS 均支持） |
@@ -46,6 +46,8 @@ cli pack --help
 | --android.storepassword | Android 自有证书库密码，使用自有证书打包时填写 |
 | --android.channels | Android 渠道包。可选值：`google`、`yyb`、`360`、`huawei`、`xiaomi`、`oppo`、`vivo`；多个渠道用英文逗号分隔 |
 | --android.aabchannels | Android AAB 渠道包 |
+| --android.minifyEnabled | 是否开启 R8 混淆与优化，仅值为 `true` 时启用（**仅适用于 uni-app x 蒸汽模式**，需 HBuilderX **5.41+**） |
+| --android.mappings | 是否生成 Java/Kotlin 混淆映射表（mapping.txt），仅值为 `true` 时启用；需先开启 `--android.minifyEnabled`（**仅适用于 uni-app x 蒸汽模式**，需 HBuilderX **5.41+**） |
 | --android.antiResignAppid | Android 防重签：绑定 appid，仅值为 `true` 时生效（**仅适用于 uni-app** 项目，需 HBuilderX **5.14+**） |
 | --android.antiResignPackageName | Android 防重签：绑定包名，仅值为 `true` 时生效（**仅适用于 uni-app** 项目，需 HBuilderX **5.14+**） |
 | --android.antiResignCertificate | Android 防重签：绑定签名，仅值为 `true` 时生效（**仅适用于 uni-app** 项目，需 HBuilderX **5.14+**） |
@@ -57,6 +59,8 @@ cli pack --help
 | --ios.certpassword | iOS 自定义证书打包使用的证书密码 |
 
 > 以下参数需 HBuilderX **5.14+**：`--dsyms`、`--ad.domestic`、`--ad.international`、`--ad.content`、`--ignoreWarnings`、`--android.antiResignAppid`、`--android.antiResignPackageName`、`--android.antiResignCertificate`。
+
+> `--android.minifyEnabled`、`--android.mappings` 需 HBuilderX **5.41+**，且仅适用于 uni-app x 蒸汽模式。
 
 **使用示例：**
 
@@ -120,6 +124,16 @@ cli pack --project demo-app --platform android --android.packagename com.example
 cli pack --project demo-app --platform android --android.packagename com.example.app --android.androidpacktype 1 --android.antiResignCertificate true
 ```
 
+#### Android 打包产物（uni-app x 蒸汽模式）
+
+```shell
+# 开启 R8 混淆与优化
+cli pack --project demo-app --platform android --android.packagename com.example.app --android.androidpacktype 1 --android.minifyEnabled true
+
+# 开启 R8 并生成 Java/Kotlin 混淆映射表（mapping.txt）
+cli pack --project demo-app --platform android --android.packagename com.example.app --android.androidpacktype 1 --android.minifyEnabled true --android.mappings true
+```
+
 #### iOS 证书与打包方式
 
 ```shell
@@ -145,7 +159,7 @@ cli pack --project demo-app --platform ios --ios.bundle com.example.app --ios.ch
 # 生成 SourceMap
 cli pack --project demo-app --platform ios --ios.bundle com.example.app --sourceMap true --ios.profile /path/to/profile.mobileprovision --ios.certfile /path/to/cert.p12 --ios.certpassword 123456
 
-# 生成 dSYM（仅 uni-app，需 HBuilderX 5.14+）
+# 生成 dSYM（uni-app / uni-app x 蒸汽模式，需 HBuilderX 5.14+）
 cli pack --project demo-app --platform ios --ios.bundle com.example.app --dsyms true --ios.profile /path/to/profile.mobileprovision --ios.certfile /path/to/cert.p12 --ios.certpassword 123456
 ```
 
@@ -331,7 +345,9 @@ cli pack certAlias --certfile D:/certs/demo.keystore --storepassword 123456
     "channels": "",
     "antiResignAppid": false,
     "antiResignPackageName": false,
-    "antiResignCertificate": false
+    "antiResignCertificate": false,
+    "minifyEnabled": false,
+    "mappings": false
   },
   "ios": {
     "bundle": "com.test.ios",
