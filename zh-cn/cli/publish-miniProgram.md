@@ -16,7 +16,7 @@
 | ------------- | ----------------------------------------------------------------------- |
 | --platform    | 必填，发行平台(MP-WEIXIN)                                               |
 | --project     | 必填，项目名称                                                          |
-| --customId    | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-weixin` |
+| --customId    | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-weixin` |
 | --appid       | 如果上传发行小程序到微信平台，则必填微信小程序 appid                    |
 | --subPackage  | 发行为混合包, 示例：--subPackage xxx                                    |
 | --upload      | 打包后是否上传到微信平台,只有值为 true 时生效                           |
@@ -77,7 +77,7 @@ cli publish mp-weixin --project 项目名称 --customId custom-weixin
 | ------------- | ----------------------------------------------------------------------- |
 | --platform    | 必填，发行平台(MP-ALIPAY)                                               |
 | --project     | 必填，项目名称                                                          |
-| --customId    | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-alipay` |
+| --customId    | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-alipay` |
 | --appid       | 必填，支付宝小程序 appid                                                |
 | --subPackage  | 发行为混合包, 示例：--subPackage xxx                                    |
 | --upload      | 打包后是否上传到支付宝平台,只有值为 true 时生效                         |

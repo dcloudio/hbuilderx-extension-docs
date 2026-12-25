@@ -34,7 +34,7 @@
 | ------------------- | -------------------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                               |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                                      |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `web`（uni-app x）或 `h5`（uni-app）；未传入 `--browser` 时使用脚本中的 `browser` 配置 |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `web`（uni-app x）或 `h5`（uni-app）；未传入 `--browser` 时使用脚本中的 `browser` 配置 |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --browser           | 浏览器类型，取值：Built、Chrome、Firefox、Ie、Edge、Safari，默认值为 Built |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false                    |

@@ -32,7 +32,7 @@
 | ------------------- | --------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                    |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                           |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-weixin` |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-weixin` |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false         |
@@ -79,7 +79,7 @@
 | ------------------- | --------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                    |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                           |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-alipay` |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-alipay` |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false         |
@@ -120,7 +120,7 @@
 | ------------------- | --------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                    |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                           |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-baidu` |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-baidu` |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false         |
@@ -161,7 +161,7 @@
 | ------------------- | --------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                    |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                           |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-toutiao` |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-toutiao` |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false         |
@@ -202,7 +202,7 @@
 | ------------------- | --------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                    |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                           |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-qq` |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-qq` |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false         |
@@ -275,7 +275,7 @@
 | ------------------- | --------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                    |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                           |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-jd` |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-jd` |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false         |
@@ -312,7 +312,7 @@
 | ------------------- | --------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                    |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                           |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-kuaishou` |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-kuaishou` |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false         |
@@ -349,7 +349,7 @@
 | ------------------- | --------------------------------------------------------------- |
 | --help              | cli 命令帮助                                                    |
 | --project           | HBuilder X 里导入的项目名称或绝对路径                           |
-| --customId          | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-lark` |
+| --customId          | 自定义脚本 ID（需 HBuilderX 5.41+），对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `mp-lark` |
 | --ui                | 切换为界面运行模式（需 HBuilderX 5.11+）。默认纯 CLI 运行，传 `--ui true` 后通过界面启动。取值：true 或 false，默认值为 false |
 | --compile           | 编译模式运行（只编译代码），取值：true 或 false，默认值为 false |
 | --continue-on-error | 编译错误后继续运行，取值：true 或 false，默认值为 false         |
