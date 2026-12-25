@@ -18,6 +18,7 @@
 | ------------- | ------------------------------------------------------------------------- |
 | --platform    | 必填，发行平台(H5)（HBuilderX 4.67-alpha+ 支持 web）                      |
 | --project     | 必填，项目名称                                                            |
+| --customId    | 自定义脚本 ID，对应项目 `package.json` 中 `uni-app.scripts` 的 key；脚本平台需为 `web`（uni-app x）或 `h5`（uni-app） |
 | --ssr         | SSR 发行，值为 true 时使用，默认为 false(项目使用 vue3 时配置此项才生效)  |
 | --ssrHost     | SSR 发行时，网页托管的服务商配置多个域名的情况下，需指定域名地址（4.51+） |
 | --ssrProvider | SSR 发行时，项目下存在多个 uniCloud 服务商，需指定服务商代号（4.51+）     |
@@ -53,6 +54,9 @@ cli publish web --project 项目名称
 
 # 发行到Web并上传到前端网页托管（HBuilderX 4.67-alpha+）
 cli publish web --project 项目名称 --webHosting true --provider aliyun --spaceId xxxxxxx
+
+# 发行到Web（使用自定义Web脚本）
+cli publish web --project 项目名称 --customId custom-web
 ```
 
 **注意事项：**
