@@ -423,6 +423,7 @@ cli uni_modules --list --project D:\projects\my-uniapp --json
 ## 相关文档@related
 
 - [uni_modules 目录规范](https://uniapp.dcloud.net.cn/plugin/uni_modules.html)
+- [uni_modules package.json 规范](https://uniapp.dcloud.net.cn/plugin/uni_modules.html#package-json)
 - [插件市场](https://ext.dcloud.net.cn/)
 - [cli 概述](/cli/README)
 - [cli 用户账号操作](/cli/user)

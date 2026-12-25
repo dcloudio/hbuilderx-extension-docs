@@ -423,6 +423,7 @@ cli uni_modules --list --project D:\projects\my-uniapp --json
 ## Related Documents@related
 
 - [uni_modules directory specification](https://uniapp.dcloud.net.cn/plugin/uni_modules.html)
+- [uni_modules package.json specification](https://uniapp.dcloud.net.cn/plugin/uni_modules.html#package-json)
 - [Plugin marketplace](https://ext.dcloud.net.cn/)
 - [CLI overview](/cli/README)
 - [CLI user account operations](/cli/user)
