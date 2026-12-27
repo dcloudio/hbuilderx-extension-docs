@@ -1,5 +1,49 @@
+## 5.41.2026122701-alpha
+* 新增 uni-agent 支持重启 HBuilderX 后自动还原 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36377)
+* 新增 uni-agent 支持左右切换及最大化显示 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36379)
+* 新增 语言服务 uni-app x 蒸汽模式 支持自定义校验开关 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35665)
+* 修复 语言服务 uvue文件的v-model写法误报错 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=34848)
+* 修复 语言服务 某些极端场景下崩溃 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35424)
+* 修复 语言服务 uvue中的style变量转到定义点击没反应 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35610)
+* 修复 语言服务 标签的bool属性代码提示， 自动补充了=“” [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=34872)
+* 修复 语言服务 uniapp项目setup模式生成周期api无法自动导包 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36236)
+* 修复 语言服务 css变量提示不全 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35737)
+* 修复 语言服务 不提示`.ts`后缀文件路径 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35627)
+* 修复 HBuilderX 打开 Markdown 预览后，预览服务端口可能暴露在局域网中 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35854)
+* 新增 uni-app (x) 项目停止运行命令 CLI launch stop，适配 uni-agent [文档](https://hx.dcloud.net.cn/cli/launch-app?id=launch-stop-app) <https://issues.dcloud.net.cn/pages/issues/detail?id=35894>
+* 新增 uni-app (x) 项目申请AppID命令 CLI appid apply [文档](https://hx.dcloud.net.cn/cli/appid) <https://issues.dcloud.net.cn/pages/issues/detail?id=35895>
+* 新增 uni-app (x) 项目运行、发行、打包等 CLI 命令优化，适配 uni-agent [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35896)
+* 新增 uni-app x 项目使用CLI screencap命令，新增--scope参数 [文档](https://hx.dcloud.net.cn/cli/screencap-app) <https://issues.dcloud.net.cn/pages/issues/detail?id=35902>
+* 新增 uni-app (x) 项目运行/发行使用CLI launch/CLI pack命令，新增--customId参数 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36262)
+* 修复 CLI命令 lsp lint --platform 没有设置文件的项目, 首次使用必失败 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35318)
+* 新增 uni-app (x) 项目支持在Linux系统使用CLI launch [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35897)
+* 新增 uni-app x 项目 Manifest 可视化鸿蒙App配置 页面脚本运行配置 [文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-harmony.html#runtime) <https://issues.dcloud.net.cn/pages/issues/detail?id=34436>
+* 新增 uni-app x 项目 Manifest 可视化Web配置、微信小程序配置、支付宝小程配置 支持启动暗黑模式选项 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35899)
+* 新增 uni-app x 项目 Manifest 可视化鸿蒙App配置 支持高德定位选项 [文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-harmony.html#locationamap) <https://issues.dcloud.net.cn/pages/issues/detail?id=36281>
+* 新增 uni-app x 项目 Manifest 可视化Android配置 支持包名选项 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36453)
+* 新增 uni-app x 项目 Manifest 可视化iOS配置 支持Bundle ID选项 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36454)
+* 新增 uni-app x 项目 Manifest 可视化Android配置、iOS配置 支持高德定位选项 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36455)
+* 新增 Windows Linux平台 uni-app (x) 项目运行支持 iOS 真机启动 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35898)
+* 修复 运行到鸿蒙设备时控制台显示检测到的崩溃信息混入了第三方应用的旧崩溃记录 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35207)
+* 新增 uni-app (x) 项目 自定义运行/发行菜单调整并支持Web [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36261)
+* 新增 uni-app x 项目 蒸汽模式 云打包支持 dSYM、R8 与 mapping.txt选项 [文档](https://doc.dcloud.net.cn/uni-app-x/tutorial/app-r8.html) <https://issues.dcloud.net.cn/pages/issues/detail?id=36260>
+* 新增 HBuilderX CLI 支持查询 uniCloud 数据库索引 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35483)
+* 修复 uniCloud 工具栏在缺少项目启动配置时返回更新成功，独立读取仍为 local [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35046)
+* 修复 运行云函数单元测试加载时找不到 Vitest runner [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35945)
+* 修复 云函数中存在 db.command 数据库操作时会导致运行自动化测试超时 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36028)
+* 新增 uni_modules 插件 uni-app x 平台兼容性补充支付宝小程序平台 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35139)
+* 新增 uni_modules 发布UTS类型的插件时补充是否支持 R8 混淆的选项 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36234)
+* macOS平台、Windows平台 修复 分栏功能使用中程序闪退 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36218)
+* macOS平台、Windows平台 修复 安装Git插件后，左侧资源管理器git项目的index.lock周期性被占用 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36358)
+* macOS平台 修复 5.31版本引发的 某些情况下，鼠标点击菜单项不生效/部分UI控件点击无反应 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=34833)
+* macOS平台 修复 5.01版本引发的 uni-agent有时需要多次点击按钮才能正确打开 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35779)
+* Windows平台 修复 点击“预览”按钮或运行内置浏览器，造成HBuilderX闪退 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=4787)
+* Windows平台 修复 HBuilderX以管理员权限打开后，HBuilderV以普通用户打开，HBuilderV的项目无法正常运行到Chrome [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36378)
+* Windows平台 修复 关闭HBuilderX时，弹窗提示内存错误 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=16441)
+* Windows平台 修复 5.01版本引发的 内置浏览器和uni-agent一起使用时造成闪退 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=34944)
+
 ## 5.38.2026112503-alpha
-* 修复 uniapp框架的一些Bug
+* 修复 真机调试运行过程中频繁修改源代码触发差量编译会导致鸿蒙工具链报错 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35198)
 
 ## 5.37.2026112003-alpha
 * 修复 语言服务 进程崩溃提示信息遮挡状态栏 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=34959)
