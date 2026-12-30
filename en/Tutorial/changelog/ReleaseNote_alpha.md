@@ -1,3 +1,7 @@
+## 5.42.2026123009-alpha
+* Fixed: HarmonyOS can now be selected in the "App - Create App wgt Package" feature [Details](https://issues.dcloud.net.cn/pages/issues/detail?id=36631)
+
+
 ## 5.41.2026122701-alpha
 * Added: uni-agent now supports automatic restoration after restarting HBuilderX [Details](https://issues.dcloud.net.cn/pages/issues/detail?id=36377)
 * Added: uni-agent now supports left/right switching and maximized display [Details](https://issues.dcloud.net.cn/pages/issues/detail?id=36379)

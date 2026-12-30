@@ -1,3 +1,6 @@
+## 5.42.2026123009-alpha
+* 修复 在“App-制作应用wgt包”对话框中未显示鸿蒙平台选项 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36631)
+
 ## 5.41.2026122701-alpha
 * 新增 uni-agent 支持重启 HBuilderX 后自动还原 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36377)
 * 新增 uni-agent 支持左右切换及最大化显示 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36379)
@@ -33,6 +36,7 @@
 * 修复 云函数中存在 db.command 数据库操作时会导致运行自动化测试超时 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36028)
 * 新增 uni_modules 插件 uni-app x 平台兼容性补充支付宝小程序平台 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35139)
 * 新增 uni_modules 发布UTS类型的插件时补充是否支持 R8 混淆的选项 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36234)
+* 新增 在“App-制作应用wgt包”功能中支持选择鸿蒙 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36806)
 * macOS平台、Windows平台 修复 分栏功能使用中程序闪退 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36218)
 * macOS平台、Windows平台 修复 安装Git插件后，左侧资源管理器git项目的index.lock周期性被占用 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36358)
 * macOS平台 修复 5.31版本引发的 某些情况下，鼠标点击菜单项不生效/部分UI控件点击无反应 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=34833)
